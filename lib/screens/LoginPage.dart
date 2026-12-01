@@ -143,13 +143,18 @@ class _LoginScreenState extends State<LoginScreen> {
                             shape: RoundedRectangleBorder(
                               borderRadius: BorderRadius.circular(10),
                             ),
+                            onPressed: () {
+                              if (_formKey.currentState.validate()) {
+                                // TODO: implement sign-in logic
+                              }
+                            },
                             color: Colors.blue,
                             disabledColor: Colors.grey.shade200,
                             splashColor: Colors.blueAccent,
                             child: Text(
                               'Sign In',
                               style: TextStyle(
-                                color: Colors.blue,
+                                color: Colors.white,
                                 fontWeight: FontWeight.bold,
                                 fontSize: 25,
                               ),
@@ -159,7 +164,7 @@ class _LoginScreenState extends State<LoginScreen> {
                         TextButton(
                           onPressed: () {},
                           child: Text(
-                            'Forgot you password?',
+                            'Forgot your password?',
                             style: TextStyle(
                               color: Colors.grey,
                             ),
