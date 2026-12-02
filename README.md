@@ -1,16 +1,52 @@
-# Signup_and_Signin_UI_Flutter
+# AuthScreens
 
-A new Flutter application.
+> Sign-up and sign-in UI screens built with Flutter.
 
-## Getting Started
+![Flutter](https://img.shields.io/badge/Flutter-2.x-02569B)
+![Dart](https://img.shields.io/badge/Dart-2.7-0175C2)
+![Platform](https://img.shields.io/badge/Platform-Android%20%7C%20iOS-blue)
 
-This project is a starting point for a Flutter application.
+## What is it?
 
-A few resources to get you started if this is your first Flutter project:
+A Flutter UI demo: sign-up and sign-in screens with form fields and navigation between the two screens. UI only - there is no real authentication: no backend, no Firebase Auth, no network calls. The Sign In button only runs an empty form check with a `TODO` where the logic would go, and the Sign Up button has no press handler at all.
 
-- [Lab: Write your first Flutter app](https://flutter.dev/docs/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://flutter.dev/docs/cookbook)
+## Features
 
-For help getting started with Flutter, view our
-[online documentation](https://flutter.dev/docs), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Sign-up screen with username, email, and password fields
+- Sign-in screen with email and password
+- Navigation between sign-up and sign-in (and back)
+- Social buttons (Google / Facebook) and "Forgot password?" shown as UI only - their handlers are empty
+
+## Tech stack
+
+| Layer | Technology |
+|---|---|
+| Framework | Flutter (Dart SDK `>=2.7.0 <3.0.0`) |
+| Language | Dart |
+| UI | Flutter widgets (Material) |
+| Platforms | Android, iOS |
+
+## Getting started
+
+**Prerequisites:** Flutter SDK, Android Studio / Xcode, an emulator or a device.
+
+```bash
+git clone https://github.com/MuhammadGamalHamam/AuthScreens.git
+cd AuthScreens
+flutter pub get
+flutter run
+```
+
+## Project structure
+
+```
+android/     # Android runner
+ios/         # iOS runner
+assets/      # Images and resources
+lib/         # Dart source (main.dart + screens)
+pubspec.yaml # Dependencies
+```
+
+---
+
+**Author:** Muhammad Gamal Hamam - Senior .NET Full-Stack Developer
